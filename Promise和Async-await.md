@@ -58,4 +58,22 @@ Promise也有一些缺点。首先，无法取消Promise，一旦新建它就会
    }, function(error) {
    // failure
    });
+   
+   Promise 新建后就会立即执行。
+
+let promise = new Promise(function(resolve, reject) {
+  console.log('Promise');
+  resolve();
+});
+
+promise.then(function() {
+  console.log('resolved.');
+});
+
+console.log('Hi!');
+
+// Promise
+// Hi!
+// resolved
+
  ```
