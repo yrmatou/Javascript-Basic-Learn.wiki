@@ -1,7 +1,7 @@
 前言
 
 ***
-## Promise
+## Promise [来源于 阮一峰老师ES6特性释义](https://es6.ruanyifeng.com/#docs/promise)
 ```js
 Promise 是异步编程的一种解决方案，
 比传统的解决方案——回调函数和事件——更合理和更强大。
