@@ -34,6 +34,17 @@ Promise 提供统一的 API，各种异步操作都可以用同样的方法进�
 Promise也有一些缺点。首先，无法取消Promise，一旦新建它就会立即执行，无法中途取消。
 其次，如果不设置回调函数，Promise内部抛出的错误，不会反应到外部。第三，当处于pending状态时，
 无法得知目前进展到哪一个阶段（刚刚开始还是即将完成）。
-
 如果某些事件不断地反复发生，一般来说，使用 Stream 模式是比部署Promise更好的选择。
 ```
+## 基本用法
+ ```js
+   Promise对象是一个构造函数，用来生成Promise实例
+   const promise = new Promise(function(resolve, reject) {
+     // ... some code
+     if (/* 异步操作成功 */){
+       resolve(value);
+     } else {
+      reject(error);
+     }
+   });
+ ```
