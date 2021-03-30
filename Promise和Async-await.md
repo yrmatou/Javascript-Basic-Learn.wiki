@@ -39,6 +39,7 @@ Promise也有一些缺点。首先，无法取消Promise，一旦新建它就会
 ## 基本用法
  ```js
    Promise对象是一个构造函数，用来生成Promise实例
+
    const promise = new Promise(function(resolve, reject) {
      // ... some code
      if (/* 异步操作成功 */){
@@ -46,5 +47,15 @@ Promise也有一些缺点。首先，无法取消Promise，一旦新建它就会
      } else {
       reject(error);
      }
+   });
+
+   使用示例
+
+   Promise实例生成以后，可以用then方法分别指定resolved状态和rejected状态的回调函数。
+
+   promise.then(function(value) {
+   // success
+   }, function(error) {
+   // failure
    });
  ```
